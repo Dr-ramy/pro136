@@ -2,16 +2,15 @@ import { getServerSession } from "next-auth";
 import { authOptions } from "@/lib/auth";
 import { redirect } from "next/navigation";
 import dbConnect from "@/lib/dbConnect";
-import ContactMessage, { IContactMessage } from "@/models/ContactMessage"; // ✅ استيراد النوع
+import ContactMessage, { IContactMessage } from "@/models/ContactMessage";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import Link from "next/link";
 import BulkDeleteWrapper from "@/app/admin/messages/BulkDeleteWrapper";
 import { headers } from "next/headers";
-import type { FilterQuery } from "mongoose";
 import { FaUserShield } from "react-icons/fa";
 
-
+// نوع الداتا اللي راح نعرضه
 type ContactMessageDTO = {
   _id: string;
   username: string;
@@ -37,19 +36,20 @@ export default async function MessagesPage() {
   const currentPage = parseInt(parsedUrl.searchParams.get("page") || "1", 10);
   const messagesPerPage = 5;
 
-  const query: FilterQuery<IContactMessage> = {}; // ✅ استخدام النوع الصحيح
+  // ✅ بدون any: نحدد الخصائص الممكنة فقط
+  const query: {
+    username?: { $regex: string; $options: string };
+    createdAt?: { $gte?: Date; $lte?: Date };
+  } = {};
+
   if (search) {
     query.username = { $regex: search, $options: "i" };
   }
 
   if (startDate || endDate) {
     query.createdAt = {};
-    if (startDate) {
-      query.createdAt.$gte = new Date(startDate);
-    }
-    if (endDate) {
-      query.createdAt.$lte = new Date(endDate);
-    }
+    if (startDate) query.createdAt.$gte = new Date(startDate);
+    if (endDate) query.createdAt.$lte = new Date(endDate);
   }
 
   const totalMessages = await ContactMessage.countDocuments(query);
@@ -78,7 +78,6 @@ export default async function MessagesPage() {
         <Input type="date" name="end" defaultValue={endDate} />
         <Button type="submit">تصفية</Button>
       </form>
-
 
       <Link href="/admin">
         <Button className="mb-4 bg-black text-white hover:bg-gray-800 cursor-pointer flex items-center gap-2">
