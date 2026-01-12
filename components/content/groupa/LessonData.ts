@@ -1,0 +1,178 @@
+import type { ButtonItem } from "@/types/types"
+
+// بيانات الدروس
+export const lessons: {
+lesson_one: ButtonItem[];lesson_two: ButtonItem[];lesson_three: ButtonItem[];lesson_four: ButtonItem[];lesson_five:ButtonItem[];
+} = {
+  lesson_one: [
+    { type: "button", id: "1vid0", text: "الأهداف", icon: "intro", time: "" },
+    { type: "button", id: "1act1", text: " نشاط", icon: "activity" },
+    { type: "button", id: "1act2", text: " تمهيد ", icon: "activity" },
+    { type: "button", id: "1vid1", text: " الغلاف الحيوي وأهميته ", icon: "video" },
+    { type: "button", id: "1vid2", text: " مكونات الغلاف الحيوي   ", icon: "video" },
+    { type: "button", id: "1act3", text: " نشاط ", icon: "activity" },
+    { type: "button", id: "1vid3", text: "تأثير الغلاف الحيوي   ", icon: "video" },
+    { type: "button", id: "1vid4", text: " التأثيرات المناخية", icon: "video" },
+    { type: "button", id: "1act4", text: " نشاط", icon: "activity" },
+    { type: "button", id: "1vid5", text: " التأثيرات الاقتصادية   ", icon: "video" },
+    { type: "button", id: "1act5", text: "نشاط ", icon: "activity" },
+    { type: "button", id: "1act6", text: "التقويم ", icon: "activity" },
+  ],
+  lesson_two: [
+    { type: "button", id: "2vid0", text: "الأهداف", icon: "intro", time: "" },
+    { type: "button", id: "2act1", text: " نشاط", icon: "activity" },
+    { type: "button", id: "2act2", text: " تمهيد ", icon: "activity" },
+    { type: "button", id: "2vid1", text: " المناخ والنباتات ", icon: "video" },
+    { type: "button", id: "2vid2", text: " الحرارة   ", icon: "video" },
+    { type: "button", id: "2act3", text: " نشاط ", icon: "activity" },
+    { type: "button", id: "2vid3", text: "الضوء   ", icon: "video" },
+    { type: "button", id: "2act4", text: " نشاط", icon: "activity" },
+    { type: "button", id: "2vid4", text: " التساقط والرطوبة", icon: "video" },
+    { type: "button", id: "2act5", text: " نشاط", icon: "activity" },
+    { type: "button", id: "2vid5", text: " الرياح   ", icon: "video" },
+    { type: "button", id: "2vid6", text: " التربة والتضاريس   ", icon: "video" },
+    { type: "button", id: "2act6", text: "نشاط ", icon: "activity" },
+    { type: "button", id: "2vid7", text: " الأنسان والحيوان   ", icon: "video" },
+    { type: "button", id: "2act7", text: "نشاط ", icon: "activity" },
+    { type: "button", id: "2act8", text: "التقويم ", icon: "activity" },
+
+  ],
+  lesson_three: [
+    { type: "button", id: "3vid0", text: "الأهداف", icon: "intro", time: "" },
+    { type: "button", id: "3act1", text: " نشاط", icon: "activity" },
+    { type: "button", id: "3act2", text: " تمهيد ", icon: "activity" },
+    { type: "button", id: "3vid1", text: " الغابات في العالم ", icon: "video" },
+    { type: "button", id: "3vid2", text: " الغابات المدارية الحارة   ", icon: "video" },
+    { type: "button", id: "3act3", text: " نشاط ", icon: "activity" },
+    { type: "button", id: "3vid3", text: "الغابات المعتدلة   ", icon: "video" },
+    { type: "button", id: "3act4", text: " نشاط", icon: "activity" },
+    { type: "button", id: "3vid4", text: " الغابات الباردة", icon: "video" },
+    { type: "button", id: "3act5", text: "نشاط ", icon: "activity" },
+    { type: "button", id: "3act6", text: "التقويم ", icon: "activity" },
+  ],
+  lesson_four: [
+    { type: "button", id: "4vid0", text: "الأهداف", icon: "intro", time: "" },
+    { type: "button", id: "4act1", text: " نشاط", icon: "activity" },
+    { type: "button", id: "4act2", text: " تمهيد ", icon: "activity" },
+    { type: "button", id: "4vid1", text: " مفهوم الحشائش ", icon: "video" },
+    { type: "button", id: "4vid2", text: " السافانا   ", icon: "video" },
+    { type: "button", id: "4act3", text: " نشاط ", icon: "activity" },
+    { type: "button", id: "4act4", text: " نشاط", icon: "activity" },
+    { type: "button", id: "4vid3", text: "السهوب   ", icon: "video" },
+    { type: "button", id: "4act5", text: "نشاط ", icon: "activity" },
+    { type: "button", id: "4vid4", text: " أنواع السهوب", icon: "video" },
+    { type: "button", id: "4act6", text: "نشاط ", icon: "activity" },
+    { type: "button", id: "4act7", text: "نشاط ", icon: "activity" },
+    { type: "button", id: "4act8", text: "التقويم ", icon: "activity" },
+  ], 
+  lesson_five: [
+    { type: "button", id: "5vid0", text: "الأهداف", icon: "intro", time: "" },
+    { type: "button", id: "5act1", text: " نشاط", icon: "activity" },
+    { type: "button", id: "5act2", text: " تمهيد ", icon: "activity" },
+    { type: "button", id: "5vid1", text: " الصحاري في العالم ", icon: "video" },
+    { type: "button", id: "5vid2", text: " الصحاري الحارة   ", icon: "video" },
+    { type: "button", id: "5act3", text: " نشاط ", icon: "activity" },
+    { type: "button", id: "5vid3", text: "خصائص الصحاري الحارة   ", icon: "video" },
+    { type: "button", id: "5vid4", text: " إقليم الصحاري الباردة", icon: "video" },
+    { type: "button", id: "5act4", text: " نشاط", icon: "activity" },
+    { type: "button", id: "5vid5", text: " خصائص الصحاري", icon: "video" },
+    { type: "button", id: "5act5", text: "نشاط ", icon: "activity" },
+    { type: "button", id: "5vid6", text: " الصحاري الباردة في العالم", icon: "video" },
+    { type: "button", id: "5act6", text: "نشاط ", icon: "activity" },
+    { type: "button", id: "5act7", text: "نشاط ", icon: "activity" },
+    { type: "button", id: "5act8", text: "نشاط ", icon: "activity" },
+    { type: "button", id: "5act9", text: "نشاط ", icon: "activity" },
+    { type: "button", id: "5act10", text: "التقويم ", icon: "activity" },
+  ], 
+}
+
+
+
+// روابط الفيديوهات
+export const videoMap: Record<string, string> = {
+  "1vid0": "/videos/vid1/vid0.mp4",
+  "1vid1": "/videos/vid1/vid1.mp4",
+  "1vid2": "/videos/vid1/vid2.mp4",
+  "1vid3": "/videos/vid1/vid3.mp4",
+  "1vid4": "/videos/vid1/vid4.mp4",
+  "1vid5": "/videos/vid1/vid5.mp4",
+  /*******************************************************************/
+  "2vid0": "/videos/vid2/vid0.mp4",
+  "2vid1": "/videos/vid2/vid1.mp4",
+  "2vid2": "/videos/vid2/vid2.mp4",
+  "2vid3": "/videos/vid2/vid3.mp4",
+  "2vid4": "/videos/vid2/vid4.mp4",
+  "2vid5": "/videos/vid2/vid5.mp4",
+  "2vid6": "/videos/vid2/vid6.mp4",
+  "2vid7": "/videos/vid2/vid7.mp4",
+  /*******************************************************************/
+  "3vid0": "/videos/vid3/vid0.mp4",
+  "3vid1": "/videos/vid3/vid1.mp4",
+  "3vid2": "/videos/vid3/vid2.mp4",
+  "3vid3": "/videos/vid3/vid3.mp4",
+  "3vid4": "/videos/vid3/vid4.mp4",
+  /*******************************************************************/
+  "4vid0": "/videos/vid4/vid0.mp4",
+  "4vid1": "/videos/vid4/vid1.mp4",
+  "4vid2": "/videos/vid4/vid2.mp4",
+  "4vid3": "/videos/vid4/vid3.mp4",
+  "4vid4": "/videos/vid4/vid4.mp4",
+  /*******************************************************************/
+  "5vid0": "/videos/vid5/vid0.mp4",
+  "5vid1": "/videos/vid5/vid1.mp4",
+  "5vid2": "/videos/vid5/vid2.mp4",
+  "5vid3": "/videos/vid5/vid3.mp4",
+  "5vid4": "/videos/vid5/vid4.mp4",
+  "5vid5": "/videos/vid5/vid5.mp4",
+  "5vid6": "/videos/vid5/vid6.mp4",
+  "5vid7": "/videos/vid5/vid7.mp4",
+  /*******************************************************************/
+}
+
+// روابط النماذج
+export const formLinks: Record<string, string> = {
+  "1act1": "  https://forms.gle/1d7LDTVZHeEwGPqc9  ",
+  "1act2": "  https://forms.gle/cmZqC3MD7cTEXgtn7  ",
+  "1act3": "  https://forms.gle/uRoyNgtrR1qqA8Ax8  ",
+  "1act4": "  https://forms.gle/XL4nvsm3vVbmXBBU7  ",
+  "1act5": "  https://forms.gle/DDrzgxYby26r7Bz78  ",
+  "1act6": "  https://forms.gle/2rgtTU9gSbK5xKsZ8  ",
+//*************************************************************************//
+  "2act1": "  https://forms.gle/cCoY9ixmSyi4T9187  ",
+  "2act2": "  https://forms.gle/yzHTppoVcG8521hi8  ",
+  "2act3": "  https://forms.gle/vUMVGFZ8igxKKwWF9  ",
+  "2act4": "  https://forms.gle/LVQK5zRtwtYgy6Ss5  ",
+  "2act5": "  https://forms.gle/TZC8gjUWQ1axywE96  ",
+  "2act6": "  https://forms.gle/quH4asuwZT6EAzzD9  ",
+  "2act7": "  https://forms.gle/JRdBd9omFfvphSg86  ",
+  "2act8": "  https://forms.gle/dNakqCpjQ3EZEWNv8  ",
+//*************************************************************************//
+  "3act1": "  https://forms.gle/12ZfZAUu3WGovGzL7  ",
+  "3act2": "  https://forms.gle/sRixLT51zg8Bjurp8  ",
+  "3act3": "  https://forms.gle/7z9YTEECwMTsWbNEA  ",
+  "3act4": "  https://forms.gle/2oJdLUdftgpanApw7  ",
+  "3act5": "  https://forms.gle/YLCXyETx2GSVLDpH7  ",
+  "3act6": "  https://forms.gle/DJJM3f8WwbgtyCgh7  ",
+//*************************************************************************//
+  "4act1": "  https://forms.gle/TEYZY6byGb9HPt3u5  ",
+  "4act2": "  https://forms.gle/WFfPfC96DsQZtsmd8  ",
+  "4act3": "  https://forms.gle/DkuMEtaQ97FSziKA7  ",
+  "4act4": "  https://forms.gle/sZRrYU28EraGZY5S9  ",
+  "4act5": "  https://forms.gle/3txd1M79hkwfri7z8  ",
+  "4act6": "  https://forms.gle/qs2D8Vz7vN6hntnf7  ",
+  "4act7": "  https://forms.gle/TFZPQg8rzSSENFiW9  ",
+  "4act8": "  https://forms.gle/8py2eHPgtpVMs26z9  ",
+//*************************************************************************//
+  "5act1": "  https://forms.gle/rZor6rqF5gZRyThv5  ",
+  "5act2": "  https://forms.gle/CKM3WPzKki26ASRY6  ",
+  "5act3": "  https://forms.gle/cpP7J51A5XLEZcvz9  ",
+  "5act4": "  https://forms.gle/kBZRgtZSAoAgCeoWA  ",
+  "5act5": "  https://forms.gle/7HarQVqDwvNdpnsv7  ",
+  "5act6": "  https://forms.gle/uZGVHMLmf841QAeu5  ",
+  "5act7": "  https://forms.gle/brLkSH7YMFVfFUGW6  ",
+  "5act8": "  https://forms.gle/fABPdV4qwX3ysP2d9  ",
+  "5act9": "  https://forms.gle/jCZwrpcqJMGXia2j8  ",
+  "5act10": " https://forms.gle/cXyaLNtCCu9WPbX79   ",
+//*************************************************************************//
+
+}
